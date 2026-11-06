@@ -1,5 +1,7 @@
 [Wiki Home](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki)
 
+* [Screenshot Tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Screenshot-Tour)
+
 * [Getting Started](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Getting-Started)
 * [Rental Workflows](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Rental-Workflows)
 * [Features Overview](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Features-Overview)

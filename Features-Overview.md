@@ -14,3 +14,9 @@
 | Installed app | Supported installation and explicit update prompts |
 
 Available screens follow the business's enabled rental options and configuration. Provider-dependent location features require suitable setup. Explore the [demo](https://demo-rental.davidalea.space/) and review [limitations](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/FAQ-and-Limitations) before buying.
+
+## See these features
+
+![Example inventory catalog and event rates](https://raw.githubusercontent.com/David-debug2/Rental-Management-Web-App-docs/main/assets/screenshots/inventory.png)
+
+Compare the [Screenshot Tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Screenshot-Tour) with your daily workflow. All pictured stock, prices and customer records are fictional demo examples.
