@@ -24,3 +24,7 @@ Configure offers and prices → receive or create a request → review availabil
 Use [FAQ and Limitations](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/FAQ-and-Limitations) for connectivity, service, payment and device boundaries. Complete installation and development guides accompany the commercial source package.
 
 [Repository README](https://github.com/David-debug2/Rental-Management-Web-App-docs) · [How I Built It](https://github.com/David-debug2/Rental-Management-Web-App-docs/blob/main/How-I-Built-It.md)
+
+## More cards and settings
+
+Explore the [Settings Showcase](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Settings-Showcase) for identity, appearance, numbering, delivery, rental options and update cards. The [Workspace Cards tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Workspace-Cards) shows all thirteen tabs at a reduced scale, including cards below the first screen.

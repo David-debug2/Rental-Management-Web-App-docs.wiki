@@ -20,3 +20,7 @@ Available screens follow the business's enabled rental options and configuration
 ![Example inventory catalog and event rates](https://raw.githubusercontent.com/David-debug2/Rental-Management-Web-App-docs/main/assets/screenshots/inventory.png)
 
 Compare the [Screenshot Tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Screenshot-Tour) with your daily workflow. All pictured stock, prices and customer records are fictional demo examples.
+
+## More cards and settings
+
+Explore the [Settings Showcase](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Settings-Showcase) for identity, appearance, numbering, delivery, rental options and update cards. The [Workspace Cards tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Workspace-Cards) shows all thirteen tabs at a reduced scale, including cards below the first screen.

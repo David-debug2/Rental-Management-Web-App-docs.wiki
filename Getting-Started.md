@@ -40,3 +40,7 @@ The mobile header offers scrollable navigation and **More Pages** for the remain
 <img src="https://raw.githubusercontent.com/David-debug2/Rental-Management-Web-App-docs/main/assets/screenshots/mobile-workspace.png" alt="Narrow mobile browser view of the workspace" width="390">
 
 This is a browser screenshot rather than a guarantee for every phone. Read [Rental Workflows](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Rental-Workflows) next, or browse the [Screenshot Tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Screenshot-Tour).
+
+## More cards and settings
+
+Explore the [Settings Showcase](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Settings-Showcase) for identity, appearance, numbering, delivery, rental options and update cards. The [Workspace Cards tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Workspace-Cards) shows all thirteen tabs at a reduced scale, including cards below the first screen.

@@ -63,3 +63,7 @@ A narrow browser view shows the compact header, horizontal navigation and More P
 <img src="https://raw.githubusercontent.com/David-debug2/Rental-Management-Web-App-docs/main/assets/screenshots/mobile-workspace.png" alt="Mobile workspace - fictional rental app example" width="390">
 
 Read [Getting Started](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Getting-Started) for your first session, [Rental Workflows](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Rental-Workflows) for the main tasks and [FAQ and Limitations](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/FAQ-and-Limitations) for important boundaries. Source code and complete setup documentation are available through [Project David on Ko-fi](https://ko-fi.com/projectdavid).
+
+## More cards and settings
+
+Explore the [Settings Showcase](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Settings-Showcase) for identity, appearance, numbering, delivery, rental options and update cards. The [Workspace Cards tour](https://github.com/David-debug2/Rental-Management-Web-App-docs/wiki/Workspace-Cards) shows all thirteen tabs at a reduced scale, including cards below the first screen.
