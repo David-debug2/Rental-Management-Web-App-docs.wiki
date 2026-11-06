@@ -1,0 +1,1 @@
+Copyright David Alea, trading as Project David. [Documentation notice](https://github.com/David-debug2/Rental-Management-Web-App-docs/blob/main/Documentation-Notice.md) · [Purchase terms](https://github.com/David-debug2/Rental-Management-Web-App-docs/blob/main/Purchase-Terms.md)
