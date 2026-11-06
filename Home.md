@@ -1,5 +1,3 @@
-# Rental Management Web App Wiki
-
 A practical overview for rental business owners, their invited teams and customers using the request page.
 
 **[Try the demo](https://demo-rental.davidalea.space/)** · **[Get the source on Ko-fi](https://ko-fi.com/projectdavid)** · **[Repository README](https://github.com/David-debug2/Rental-Management-Web-App-docs)**

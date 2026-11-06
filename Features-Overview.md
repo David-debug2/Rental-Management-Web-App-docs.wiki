@@ -1,5 +1,3 @@
-# Features overview
-
 | Area | What it helps with |
 | --- | --- |
 | Dashboard and calendar | Upcoming work, availability and recorded results |

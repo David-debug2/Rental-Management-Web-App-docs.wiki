@@ -1,5 +1,3 @@
-# Rental workflows
-
 ## Customer request
 
 Open the business's public booking page. Choose an enabled rental type and suitable dates or items, enter your contact and venue details, review the estimate and submit through verification. A request stays pending until the business approves it. An estimate is not an issued receipt or payment confirmation.

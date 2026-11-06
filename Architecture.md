@@ -1,5 +1,3 @@
-# Architecture
-
 ![Application architecture](https://github.com/David-debug2/Rental-Management-Web-App-docs/raw/main/assets/Rental-App-Architecture.svg)
 
 The browser runs the React and TypeScript interface. Cloudflare hosts the app and handles backend requests. Supabase provides sign-in, the shared database and private image storage. Verification and optional mapping services support the corresponding workflows.

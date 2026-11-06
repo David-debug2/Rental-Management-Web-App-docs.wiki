@@ -1,5 +1,3 @@
-# FAQ and limitations
-
 ## Is this repository the application source?
 
 It contains public documentation and overview artwork. The commercial source and complete setup guides are available through [Project David on Ko-fi](https://ko-fi.com/projectdavid).

@@ -1,5 +1,3 @@
-# Purchase and license
-
 Visit [Project David's Ko-fi shop](https://ko-fi.com/projectdavid) for the source-code product and ask questions before buying. The seller and licensor is David Alea, trading as Project David.
 
 The commercial license permits perpetual private use and modification, including unlimited customized and rebranded client apps. You may charge for working applications you deliver. You may not publish, share or resell the original or modified development source. A customer needing that source requires a separate license or written permission.
